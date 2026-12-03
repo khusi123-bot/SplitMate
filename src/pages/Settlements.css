@@ -1,0 +1,190 @@
+
+.settlements-page {
+  min-height: 100vh;
+  padding: 35px 50px;
+  background: #f8f9fc;
+}
+
+.settlements-header {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin-bottom: 35px;
+}
+
+.settlements-header button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  background: white;
+  padding: 11px 15px;
+  border-radius: 8px;
+  color: #6255dc;
+  cursor: pointer;
+}
+
+.settlements-header h1 {
+  font-size: 27px;
+}
+
+.settlements-content {
+  background: white;
+  padding: 25px;
+  border-radius: 13px;
+  border: 1px solid #edf0f5;
+}
+
+.settlements-content > p {
+  color: #8992a3;
+  font-size: 14px;
+  margin-top: 7px;
+  margin-bottom: 25px;
+}
+
+.no-settlements {
+  text-align: center;
+  padding: 55px 10px;
+  color: #8992a3;
+}
+
+.no-settlements h3 {
+  color: #334155;
+  margin: 15px 0 8px;
+}
+
+.no-settlements p {
+  font-size: 13px;
+}
+
+.settlement-card {
+  border: 1px solid #edf0f5;
+  border-radius: 10px;
+  padding: 20px;
+  margin-top: 18px;
+  min-width: 0;
+}
+
+.settlement-card > p {
+  color: #8992a3;
+  font-size: 13px;
+  margin-top: 8px;
+  overflow-wrap: anywhere;
+}
+
+.settlement-members {
+  margin-top: 18px;
+}
+
+.settlement-member {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 14px 0;
+  border-top: 1px solid #edf0f5;
+}
+
+.settlement-member > div:first-child {
+  min-width: 0;
+}
+
+.settlement-member strong {
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.settlement-member p {
+  color: #8992a3;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+.settlement-member button {
+  background: #6255dc;
+  color: white;
+  border: none;
+  padding: 9px 13px;
+  border-radius: 7px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.settled-label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #16a36a;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+/* Tablets */
+@media (max-width: 900px) {
+  .settlements-page {
+    padding: 28px 22px;
+  }
+}
+
+/* Mobile phones */
+@media (max-width: 600px) {
+  .settlements-page {
+    padding: 22px 13px;
+  }
+
+  .settlements-header {
+    align-items: flex-start;
+    gap: 14px;
+    margin-bottom: 25px;
+  }
+
+  .settlements-header h1 {
+    font-size: 22px;
+  }
+
+  .settlements-header button {
+    padding: 10px;
+    font-size: 12px;
+    white-space: nowrap;
+  }
+
+  .settlements-content {
+    padding: 18px 13px;
+  }
+
+  .settlement-card {
+    padding: 15px 12px;
+  }
+
+  .settlement-member {
+    gap: 10px;
+    padding: 13px 0;
+  }
+
+  .settlement-member strong {
+    font-size: 12px;
+  }
+
+  .settlement-member p {
+    font-size: 11px;
+  }
+
+  .settlement-member button {
+    padding: 8px 10px;
+    font-size: 11px;
+  }
+
+  .settled-label {
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 360px) {
+  .settlements-header {
+    flex-wrap: wrap;
+  }
+
+  .settlement-member {
+    align-items: flex-start;
+  }
+}

@@ -1,0 +1,138 @@
+
+.feedback-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 15px;
+  background: #f8f9fc;
+}
+
+.feedback-card {
+  width: 100%;
+  max-width: 550px;
+  padding: 35px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.06);
+}
+
+.feedback-back {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: none;
+  border: none;
+  color: #6255dc;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+.feedback-heading {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #6255dc;
+}
+
+.feedback-heading h1 {
+  color: #1e293b;
+  font-size: 24px;
+  margin: 12px 0 8px;
+}
+
+.feedback-heading p {
+  color: #8992a3;
+  font-size: 14px;
+}
+
+.feedback-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.feedback-card label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #334155;
+  margin-top: 8px;
+}
+
+.feedback-card select,
+.feedback-card textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  outline: none;
+  font-family: inherit;
+  font-size: 14px;
+  background: white;
+}
+
+.feedback-card select:focus,
+.feedback-card textarea:focus {
+  border-color: #6255dc;
+}
+
+.feedback-card textarea {
+  resize: vertical;
+}
+
+.feedback-submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px;
+  margin-top: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #6255dc;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.feedback-submit:hover {
+  background: #5043c5;
+}
+
+@media (max-width: 600px) {
+  .feedback-page {
+    padding: 20px 13px;
+    align-items: flex-start;
+  }
+
+  .feedback-card {
+    padding: 25px 18px;
+    margin: auto 0;
+  }
+
+  .feedback-back {
+    margin-bottom: 24px;
+  }
+
+  .feedback-heading h1 {
+    font-size: 21px;
+  }
+
+  .feedback-heading p {
+    font-size: 13px;
+  }
+
+  .feedback-card select,
+  .feedback-card textarea {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 360px) {
+  .feedback-card {
+    padding: 22px 14px;
+  }
+
+  .feedback-heading h1 {
+    font-size: 19px;
+  }
+}

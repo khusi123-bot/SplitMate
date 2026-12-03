@@ -1,0 +1,145 @@
+
+.settings-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+  background: #f8f9fc;
+}
+
+.settings-card {
+  width: 100%;
+  max-width: 520px;
+  padding: 35px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.06);
+}
+
+.settings-back {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: none;
+  border: none;
+  color: #6255dc;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+.settings-heading {
+  text-align: center;
+  color: #6255dc;
+  margin-bottom: 30px;
+}
+
+.settings-heading h1 {
+  color: #1e293b;
+  font-size: 24px;
+  margin: 12px 0 8px;
+}
+
+.settings-heading p {
+  color: #8992a3;
+  font-size: 14px;
+}
+
+.settings-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.settings-card label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #334155;
+  margin-top: 8px;
+}
+
+.settings-input {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  color: #8992a3;
+  min-width: 0;
+}
+
+.settings-input:focus-within {
+  border-color: #6255dc;
+}
+
+.settings-input input {
+  width: 100%;
+  min-width: 0;
+  padding: 13px 0;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  color: #334155;
+  background: transparent;
+}
+
+.settings-input input[readonly] {
+  color: #8992a3;
+  cursor: not-allowed;
+}
+
+.settings-save {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 18px;
+  padding: 13px;
+  background: #6255dc;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.settings-save:hover {
+  background: #5043c5;
+}
+
+/* Tablets and mobile */
+@media (max-width: 600px) {
+  .settings-page {
+    padding: 20px 13px;
+    align-items: flex-start;
+  }
+
+  .settings-card {
+    padding: 25px 18px;
+    margin: auto 0;
+  }
+
+  .settings-back {
+    margin-bottom: 24px;
+  }
+
+  .settings-heading h1 {
+    font-size: 21px;
+  }
+
+  .settings-heading p {
+    font-size: 13px;
+  }
+}
+
+/* Small phones */
+@media (max-width: 360px) {
+  .settings-card {
+    padding: 22px 14px;
+  }
+
+  .settings-heading h1 {
+    font-size: 19px;
+  }
+}

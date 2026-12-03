@@ -1,0 +1,145 @@
+
+.login-page {
+  display: flex;
+  min-height: 100vh;
+}
+
+.login-left {
+  width: 50%;
+  background: linear-gradient(135deg, #5145cd, #7768ed);
+  color: white;
+  padding: 45px 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.login-left h1 {
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.login-message h2 {
+  font-size: 42px;
+  line-height: 1.3;
+}
+
+.login-message p {
+  margin-top: 18px;
+  line-height: 1.8;
+  color: #e4e0ff;
+  max-width: 380px;
+}
+
+.login-footer {
+  font-size: 13px;
+  color: #e4e0ff;
+}
+
+.login-right {
+  width: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 420px;
+}
+
+.login-card h2 {
+  font-size: 29px;
+  margin-bottom: 10px;
+}
+
+.login-subtitle {
+  color: #8992a3;
+  margin-bottom: 35px;
+  font-size: 14px;
+}
+
+.login-card label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 9px;
+  margin-top: 20px;
+}
+
+.login-card input,
+.login-card select {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #e1e5ed;
+  border-radius: 9px;
+  outline: none;
+  font-size: 14px;
+  background: white;
+}
+
+.login-card input:focus,
+.login-card select:focus {
+  border-color: #6558df;
+}
+
+.login-button {
+  width: 100%;
+  padding: 15px;
+  background: #6255dc;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  font-weight: 600;
+  margin-top: 28px;
+}
+
+.login-button:hover {
+  background: #5145c5;
+}
+
+.register-text {
+  text-align: center;
+  font-size: 14px;
+  margin-top: 25px;
+  color: #8992a3;
+}
+
+.register-text a {
+  color: #6255dc;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .login-left {
+    display: none;
+  }
+
+  .login-right {
+    width: 100%;
+    min-height: 100vh;
+    padding: 30px 22px;
+  }
+}
+
+@media (max-width: 400px) {
+  .login-right {
+    padding: 25px 16px;
+  }
+
+  .login-card h2 {
+    font-size: 25px;
+  }
+
+  .login-subtitle {
+    margin-bottom: 25px;
+  }
+
+  .login-card input,
+  .login-card select {
+    padding: 12px;
+  }
+}
